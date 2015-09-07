@@ -1,1 +1,1 @@
-The Silent Net
+[Official Website] (http://thesilentnet.com/) [Wiki Home] (https://github.com/JoshMiles/TheSilentNet/wiki/) [Create an issue ticket] (https://github.com/JoshMiles/TheSilentNet/issues/new)
