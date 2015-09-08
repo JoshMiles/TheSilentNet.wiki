@@ -32,6 +32,8 @@ Each TLN is responsible for 1,024 SNs. The TLN's job is to validate the domain r
 
 Each TLN submits newly added domain information to the other TLNs to add to their domain cache (the cache speeds up external requests significantly) once every 24 hours (however each TLN submits at different intervals to prevent mass stress on the network during this process). 
 
+Again, only frequent external requests authorise a domain's move from the domain cache to the TLN's cIPc. The domain information expires inside the domain cache after 12 hours of inactivity inside the TLN's network.
+
 ## Sub-nodes (SNs)
 ### What are sub-nodes?
 A sub-node is actually either an a-node or a b-node, it is an umbrella term for both.
