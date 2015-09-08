@@ -1,3 +1,9 @@
+# What is The Silent Net?
+
+A very good question.
+
+The Silent Net is a decentralized, distributed network (and unrestricted) network for the transferring of webpages, sites and documents. 
+
 # The Silent Net Names
 There are a few names for The Silent Net. The following list shows the acceptable names for the network:
 
